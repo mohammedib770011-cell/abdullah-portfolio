@@ -9,34 +9,34 @@
 <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;400;500;700;800&family=Poppins:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
-    --ink: #1B1A2E;
-    --ink-soft: #2A2840;
-    --parchment: #F6EFE3;
-    --parchment-soft: #EFE5D4;
-    --amber: #C9722B;
-    --amber-bright: #E08A3C;
-    --sage: #7A8B6F;
-    --gold: #D4A857;
-    --line: rgba(201, 114, 43, 0.25);
+    --ink: #0A1628;
+    --ink-soft: #112240;
+    --parchment: #F8FAFF;
+    --parchment-soft: #EDF2FF;
+    --amber: #1B3A6B;
+    --amber-bright: #2A5298;
+    --sage: #4A6FA5;
+    --gold: #2A5298;
+    --line: rgba(27, 58, 107, 0.25);
 
     --bg: var(--parchment);
     --bg-soft: var(--parchment-soft);
     --fg: var(--ink);
-    --fg-soft: #5C5870;
-    --card: #FFFDF8;
-    --border: rgba(27, 26, 46, 0.12);
-    --shadow: rgba(27, 26, 46, 0.08);
+    --fg-soft: #3A4F6B;
+    --card: #FFFFFF;
+    --border: rgba(27, 58, 107, 0.15);
+    --shadow: rgba(10, 22, 40, 0.1);
   }
 
   [data-theme="dark"] {
     --bg: var(--ink);
     --bg-soft: var(--ink-soft);
     --fg: var(--parchment);
-    --fg-soft: #B6B2C8;
-    --card: #232140;
-    --border: rgba(246, 239, 227, 0.1);
+    --fg-soft: #A8C0E8;
+    --card: #112240;
+    --border: rgba(248, 250, 255, 0.1);
     --shadow: rgba(0, 0, 0, 0.4);
-    --line: rgba(212, 168, 87, 0.3);
+    --line: rgba(42, 82, 152, 0.4);
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -324,12 +324,14 @@
     pointer-events: none;
   }
 
-  .portrait-frame .initials {
-    font-family: 'Aref Ruqaa', serif;
-    font-size: 5rem;
-    color: var(--parchment);
+  .portrait-frame img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
     z-index: 1;
-    opacity: 0.92;
   }
 
   /* ===== Section heads ===== */
@@ -621,7 +623,8 @@
       </div>
       <div class="hero-portrait reveal">
         <div class="portrait-frame">
-          <span class="initials">AA</span>
+          <img src="https://i.ibb.co/sphHyhpW/DSC-2311.jpg" alt="عبدالله اللهيب" onerror="this.style.display='none';this.parentElement.querySelector('.initials').style.display='flex'">
+          <span class="initials" style="display:none;position:absolute;inset:0;align-items:center;justify-content:center;font-family:'Aref Ruqaa',serif;font-size:5rem;color:#fff;z-index:1;">AA</span>
         </div>
       </div>
     </div>
@@ -823,7 +826,9 @@
           </div>
         </a>
         <a class="contact-card" href="https://www.linkedin.com/in/abdullah-alluhaib" target="_blank" rel="noopener">
-          <div class="contact-icon">in</div>
+          <div class="contact-icon" style="background:none;padding:0;overflow:hidden;">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn" style="width:46px;height:46px;object-fit:cover;border-radius:12px;">
+          </div>
           <div>
             <div class="label"><span data-lang-el="ar" class="inline">لينكدإن</span><span data-lang-el="en" class="inline">LinkedIn</span></div>
             <div class="value">Abdullah Alluhaib</div>
